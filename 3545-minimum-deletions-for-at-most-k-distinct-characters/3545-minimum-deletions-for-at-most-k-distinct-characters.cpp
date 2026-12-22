@@ -15,10 +15,10 @@ public:
         int out=0;
         sort(freq, freq + 26);
         for(int i=0;i<diff;i++){
-            for(int i=0;i<26;i++){
-                if(freq[i]>0){
-                    out+= freq[i];
-                    freq[i]=0;
+            for(int j=0;j<26;j++){
+                if(freq[j]>0){
+                    out+= freq[j];
+                    freq[j]=0;
                     break;
             }
         }
